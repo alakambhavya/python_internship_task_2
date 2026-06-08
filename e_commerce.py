@@ -15,7 +15,6 @@ def add_products():
 		print(i["product_name"],"\t\t\t",i["product_price"],"\t\t\t\t",i["product_quantity"])
 	print("product added successfully")
 def search_product():
-		if products:
 			product_name=input("enter product name : ")   
 			temp=[]
 			for i in products:
@@ -23,9 +22,7 @@ def search_product():
 				if  product_name in temp:
 					print("product found:")
 				else:  
-					print("product not found")
-		else:
-			print("product is not there")			
+					print("product not found")		
 def add_to_cart():
 		
 		if products:
